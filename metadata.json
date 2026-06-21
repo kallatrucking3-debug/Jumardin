@@ -1,0 +1,6 @@
+{
+  "name": "Gudang Part CLM",
+  "description": "Aplikasi manajemen stok sparepart gudang dengan pemindaian barcode, notifikas batas minimum stok, dan sinkronisasi ke Google Spreadsheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
